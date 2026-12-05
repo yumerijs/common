@@ -26,7 +26,7 @@
   },
   "homepage": "https://github.com/yumerijs/yumeri#readme",
   "devDependencies": {
-    "@types/node": "^22.14.1",
+    "@types/node": "^26.6.6",
     "@yumerijs/types": "^3.0.0",
     "typescript": "^5.8.2",
     "yumeri-plugin-user": "^1.2.0"
